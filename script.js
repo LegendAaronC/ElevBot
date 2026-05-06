@@ -122,7 +122,7 @@
 
   function solveMastermind(show) {
     const answer = b64DecodeUnicode($('#correctWord').val());
-    if (!answer) { showPanel('Could not find the answer — it may be server-validated only.'); return; }
+    if (!answer) { showPanel('Could not find the answer.'); return; }
     const clean = answer.replace(/ /g, '');
     if (show) {
       showPanel('The word is: ' + clean);
